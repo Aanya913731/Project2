@@ -34,5 +34,4 @@ def game():
         else:
             print("\n Invalid choice! Please enter 1, 2, or 3.")
 
-
-    game()
+game()
